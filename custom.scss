@@ -1,0 +1,368 @@
+/*-- scss:defaults --*/
+
+// Palette — slate + warm ivory + steel blue accent
+$body-bg: #fafaf8;
+$body-color: #1c1c1c;
+$link-color: #2e5fa3;
+$link-hover-color: #1a3f78;
+$font-family-base: 'Source Serif 4', Georgia, serif;
+$headings-font-family: 'DM Sans', 'Helvetica Neue', sans-serif;
+$font-size-base: 1.05rem;
+$line-height-base: 1.75;
+$headings-font-weight: 600;
+$navbar-bg: #fafaf8;
+$navbar-fg: #1c1c1c;
+$footer-bg: #f0f0ec;
+$border-radius: 4px;
+
+/*-- scss:rules --*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* ── Global ── */
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+  color: #111;
+}
+
+p, li {
+  color: #2a2a2a;
+}
+
+code, pre {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.88em;
+}
+
+/* ── Navbar ── */
+.navbar {
+  border-bottom: 1px solid #e8e8e4;
+  padding-top: 0.9rem;
+  padding-bottom: 0.9rem;
+}
+
+.navbar-brand {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #111 !important;
+  letter-spacing: -0.01em;
+}
+
+.nav-link {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #444 !important;
+  letter-spacing: 0.01em;
+  transition: color 0.15s;
+}
+
+.nav-link:hover {
+  color: #111 !important;
+}
+
+/* ── Hero (index page) ── */
+.hero-section {
+  padding: 5rem 0 3.5rem 0;
+  border-bottom: 1px solid #e8e8e4;
+  margin-bottom: 3rem;
+}
+
+.hero-section h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: #0d0d0d;
+}
+
+.hero-section .tagline {
+  font-family: 'Source Serif 4', serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: #555;
+  max-width: 600px;
+  line-height: 1.65;
+  margin-bottom: 1.8rem;
+}
+
+.hero-section .badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.badge-pill {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid #c8c8c2;
+  border-radius: 100px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #444;
+  background: transparent;
+  letter-spacing: 0.01em;
+}
+
+.btn-primary-custom {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  background: #1c1c1c;
+  color: #fff !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: 4px;
+  text-decoration: none !important;
+  transition: background 0.15s;
+  letter-spacing: 0.01em;
+}
+
+.btn-primary-custom:hover {
+  background: #2e5fa3;
+}
+
+.btn-outline-custom {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border: 1px solid #aaa;
+  color: #333 !important;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 500;
+  border-radius: 4px;
+  text-decoration: none !important;
+  transition: border-color 0.15s, color 0.15s;
+  letter-spacing: 0.01em;
+  margin-left: 0.6rem;
+}
+
+.btn-outline-custom:hover {
+  border-color: #2e5fa3;
+  color: #2e5fa3 !important;
+}
+
+/* ── Project Cards ── */
+.project-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 700px) {
+  .project-grid { grid-template-columns: 1fr; }
+  .hero-section h1 { font-size: 2rem; }
+}
+
+.project-card {
+  border: 1px solid #e0e0da;
+  border-radius: 6px;
+  padding: 1.5rem 1.6rem;
+  background: #fff;
+  text-decoration: none !important;
+  display: block;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.project-card:hover {
+  border-color: #2e5fa3;
+  box-shadow: 0 2px 12px rgba(46,95,163,0.08);
+}
+
+.project-card .card-domain {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2e5fa3;
+  margin-bottom: 0.5rem;
+}
+
+.project-card h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111;
+}
+
+.project-card p {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
+}
+
+.project-card .tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.18rem 0.55rem;
+  background: #f0f0ec;
+  border-radius: 3px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.73rem;
+  color: #555;
+}
+
+/* ── Section headings ── */
+.section-label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 1.2rem;
+}
+
+/* ── Project pages ── */
+.project-meta {
+  border-top: 1px solid #e8e8e4;
+  border-bottom: 1px solid #e8e8e4;
+  padding: 1rem 0;
+  margin: 1.5rem 0 2rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.project-meta .meta-item {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #666;
+}
+
+.project-meta .meta-item strong {
+  color: #222;
+  display: block;
+  font-size: 0.73rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.15rem;
+}
+
+.callout-insight {
+  background: #f4f7fc;
+  border-left: 3px solid #2e5fa3;
+  padding: 1rem 1.2rem;
+  border-radius: 0 4px 4px 0;
+  margin: 1.5rem 0;
+  font-family: 'Source Serif 4', serif;
+  font-size: 0.97rem;
+  color: #2a2a2a;
+}
+
+.plot-placeholder {
+  background: #f5f5f2;
+  border: 1.5px dashed #ccc;
+  border-radius: 6px;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  color: #999;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  margin: 1.5rem 0;
+}
+
+/* ── About page ── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 650px) {
+  .about-grid { grid-template-columns: 1fr; }
+}
+
+.about-photo-placeholder {
+  aspect-ratio: 1;
+  background: #e8e8e4;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+}
+
+/* ── Resume page ── */
+.resume-section-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #888;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid #e0e0da;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.resume-entry {
+  margin-bottom: 1.4rem;
+}
+
+.resume-entry .entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.resume-entry .entry-title {
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 600;
+  font-size: 0.97rem;
+  color: #111;
+}
+
+.resume-entry .entry-date {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.resume-entry .entry-org {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.88rem;
+  color: #555;
+  margin-bottom: 0.4rem;
+}
+
+.resume-entry ul {
+  margin-top: 0.4rem;
+  padding-left: 1.2rem;
+}
+
+.resume-entry li {
+  font-size: 0.92rem;
+  color: #444;
+  margin-bottom: 0.25rem;
+}
+
+/* ── Footer ── */
+.nav-footer {
+  border-top: 1px solid #e8e8e4;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  color: #999;
+}

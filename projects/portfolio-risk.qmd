@@ -1,0 +1,110 @@
+---
+title: "Portfolio Risk Analytics"
+description: "A risk analytics project comparing volatility, covariance, VaR, and stress scenarios under alternative assumptions."
+date: "2026"
+categories: [Finance, Risk, Python, Portfolio]
+---
+
+```{=html}
+<div class="project-meta">
+  <div class="meta-item"><strong>Domain</strong> Financial Risk</div>
+  <div class="meta-item"><strong>Tools</strong> Python · pandas · numpy · scipy · matplotlib</div>
+  <div class="meta-item"><strong>Skills</strong> Portfolio Risk · VaR · Covariance · Stress Testing</div>
+  <div class="meta-item"><strong>Status</strong> In progress</div>
+</div>
+```
+
+[View on GitHub](https://github.com/kzyanj/YOUR_PORTFOLIO_RISK_REPO){.btn-primary-custom} ← replace after you create the repo
+
+---
+
+## Motivation
+
+Risk metrics are useful only when their assumptions are visible. Portfolio volatility, Value-at-Risk, and stress testing can produce very different conclusions depending on return distributions, covariance estimation, and sample windows.
+
+This project is designed to answer a practical question: **how much do portfolio risk conclusions change when we change the assumptions?**
+
+```{=html}
+<div class="callout-insight">
+  The goal is not to present one risk number as “the truth,” but to compare multiple risk estimates and explain why they differ.
+</div>
+```
+
+---
+
+## Planned Analysis
+
+### 1. Portfolio construction
+
+Define a small multi-asset portfolio, for example broad equity ETFs, fixed income, and commodities. Compute daily returns and cumulative performance.
+
+```{=html}
+<div class="plot-placeholder">
+  Add chart: cumulative returns or normalized price series for each asset.
+</div>
+```
+
+### 2. Volatility and covariance
+
+Estimate portfolio volatility using sample covariance and compare it with alternative covariance assumptions such as rolling windows or shrinkage.
+
+```{=html}
+<div class="plot-placeholder">
+  Add chart: rolling annualized portfolio volatility.
+</div>
+```
+
+### 3. Value-at-Risk
+
+Compare several VaR approaches:
+
+| Method | Main assumption | Output to add |
+|---|---|---|
+| Parametric normal VaR | Returns are approximately normal | 95% and 99% VaR |
+| Historical simulation | Past empirical returns represent risk | 95% and 99% VaR |
+| Fat-tailed model | Extreme returns are more likely than under normality | 95% and 99% VaR |
+
+```{=html}
+<div class="plot-placeholder">
+  Add chart: return distribution with VaR thresholds.
+</div>
+```
+
+### 4. Stress testing
+
+Design simple stress scenarios that are easy to explain:
+
+- Equity drawdown scenario
+- Interest-rate shock scenario
+- Correlation spike / diversification breakdown scenario
+
+```{=html}
+<div class="plot-placeholder">
+  Add chart: portfolio impact under each stress scenario.
+</div>
+```
+
+---
+
+## Expected Takeaways
+
+1. Tail risk estimates are sensitive to distributional assumptions.
+2. Covariance and correlation are not stable through time.
+3. Stress testing answers questions that VaR may hide, especially in extreme but plausible scenarios.
+
+---
+
+## Limitations & Next Steps
+
+- Add tickers, sample period, and portfolio weights.
+- Add final VaR values and stress-test outputs.
+- Report both VaR and Expected Shortfall if possible.
+- Keep the interpretation focused on assumptions rather than claiming the model is predictive.
+
+---
+
+## Technical Notes
+
+The intended workflow uses Python with `pandas`, `numpy`, `scipy`, `matplotlib`, and optionally `sklearn.covariance` for shrinkage covariance estimation.
+
+← [Back to Projects](../projects.qmd)

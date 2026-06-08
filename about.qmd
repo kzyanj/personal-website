@@ -1,0 +1,83 @@
+---
+title: "About"
+---
+
+```{=html}
+<div class="about-grid">
+  <div>
+    <div class="about-photo-placeholder">
+      <!-- Replace with: <img src="assets/img/headshot.jpg" alt="Kensley Zhou" style="width:100%;border-radius:6px;"> -->
+      Photo
+    </div>
+  </div>
+  <div>
+```
+
+## Kensley Zhou
+
+I am a **Data Science Specialist** at the **University of Toronto**, with coursework and project experience in statistical modeling, applied regression, time series analysis, computational methods, and data-driven decision-making.
+
+My academic and project work sits at the intersection of rigorous statistical thinking and applied domains — primarily financial risk, portfolio analytics, macroeconomic data, and environmental data science. I am especially interested in problems where assumptions, missingness, and uncertainty meaningfully affect the conclusions that can be defended.
+
+```{=html}
+  </div>
+</div>
+```
+
+---
+
+```{=html}
+<p class="section-label">Areas of Focus</p>
+```
+
+**Statistical Modeling & Inference**  
+Regression analysis, probability, mathematical statistics, non-parametric methods, and the practical limits of inference under real-world data conditions including missingness and measurement error.
+
+**Financial Risk & Portfolio Analytics**  
+Portfolio risk decomposition, covariance estimation, Value-at-Risk frameworks, stress testing, and the communication of model assumptions in decision-making contexts.
+
+**Spatial & Environmental Data**  
+Exploratory analysis of geospatial datasets, structured missingness patterns, and the challenge of drawing statistical conclusions from uneven observational coverage.
+
+**Time Series & Macroeconomic Forecasting**  
+Mixed-frequency data, consumption tracking, forecasting, and uncertainty quantification in macroeconomic applications.
+
+---
+
+```{=html}
+<p class="section-label">Education</p>
+```
+
+**University of Toronto** — HBSc, Data Science Specialist  
+Expected graduation: **June 2026**
+
+Relevant coursework: Mathematical Statistics, Applied Regression Analysis, Probability Theory, Computational Statistics, Time Series Analysis, Data Science, Algorithms, and Machine Learning.
+
+---
+
+```{=html}
+<p class="section-label">Technical Skills</p>
+```
+
+| Category | Tools |
+|---|---|
+| Languages | R, Python, SQL, Java |
+| Statistical / ML | regression, GLMs, time series, clustering, dimensionality reduction, model evaluation |
+| Data & Spatial | `tidyverse`, `ggplot2`, `sf`, `terra`, `pandas`, `geopandas` |
+| Risk & Finance | portfolio risk, VaR, covariance estimation, stress testing, macro indicators |
+| Reporting | Quarto, R Markdown, LaTeX, Jupyter |
+| Workflow | Git, GitHub, VS Code, RStudio, IntelliJ IDEA |
+
+---
+
+```{=html}
+<p class="section-label" id="contact">Contact</p>
+```
+
+I am interested in **risk analytics, investment analytics, research assistant, and applied data science opportunities**.
+
+- **Email:** [your.email@mail.utoronto.ca](mailto:your.email@mail.utoronto.ca) ← replace
+- **GitHub:** [github.com/kzyanj](https://github.com/kzyanj)
+- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN) ← replace
+
+[Download Resume (PDF)](assets/resume.pdf){.btn-primary-custom} &nbsp;← add your actual resume PDF here

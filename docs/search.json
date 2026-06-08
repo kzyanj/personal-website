@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Photo\n    \n  \n  \n\n\nI am a Data Science Specialist at the University of Toronto, with coursework and project experience in statistical modeling, applied regression, time series analysis, computational methods, and data-driven decision-making.\nMy academic and project work sits at the intersection of rigorous statistical thinking and applied domains — primarily financial risk, portfolio analytics, macroeconomic data, and environmental data science. I am especially interested in problems where assumptions, missingness, and uncertainty meaningfully affect the conclusions that can be defended.\nAreas of Focus\nStatistical Modeling & Inference\nRegression analysis, probability, mathematical statistics, non-parametric methods, and the practical limits of inference under real-world data conditions including missingness and measurement error.\nFinancial Risk & Portfolio Analytics\nPortfolio risk decomposition, covariance estimation, Value-at-Risk frameworks, stress testing, and the communication of model assumptions in decision-making contexts.\nSpatial & Environmental Data\nExploratory analysis of geospatial datasets, structured missingness patterns, and the challenge of drawing statistical conclusions from uneven observational coverage.\nTime Series & Macroeconomic Forecasting\nMixed-frequency data, consumption tracking, forecasting, and uncertainty quantification in macroeconomic applications.\nEducation\nUniversity of Toronto — HBSc, Data Science Specialist\nExpected graduation: June 2026\nRelevant coursework: Mathematical Statistics, Applied Regression Analysis, Probability Theory, Computational Statistics, Time Series Analysis, Data Science, Algorithms, and Machine Learning.\nTechnical Skills\nContact\nI am interested in risk analytics, investment analytics, research assistant, and applied data science opportunities.\nDownload Resume (PDF)  ← add your actual resume PDF here"
+  },
+  {
+    "objectID": "about.html#kensley-zhou",
+    "href": "about.html#kensley-zhou",
+    "title": "About",
+    "section": "",
+    "text": "I am a Data Science Specialist at the University of Toronto, with coursework and project experience in statistical modeling, applied regression, time series analysis, computational methods, and data-driven decision-making.\nMy academic and project work sits at the intersection of rigorous statistical thinking and applied domains — primarily financial risk, portfolio analytics, macroeconomic data, and environmental data science. I am especially interested in problems where assumptions, missingness, and uncertainty meaningfully affect the conclusions that can be defended."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "These projects reflect my work in statistical modeling, financial risk, spatial analysis, and applied data analysis. The emphasis is not only technical implementation, but also problem framing: what the data supports, where the assumptions are load-bearing, and how findings should be communicated.\n\nFinance & Risk\n\nPortfolio Risk Analytics\nA portfolio risk analytics project comparing volatility, covariance, Value-at-Risk, and stress scenarios across a multi-asset portfolio. The central question is: how sensitive are risk conclusions to distributional assumptions and estimation windows?\nMethods: Python · portfolio covariance · VaR · historical simulation · stress testing\nStatus: In progress — add final plots and metric values before publishing\n\nEnvironmental & Spatial\n\n\nMethane Spatial EDA & Missingness Analysis\nExploratory analysis of methane observations with a focus on geographic coverage patterns, structured missingness, and what these gaps imply for downstream analysis.\nMethods: R · sf · terra · spatial visualization · missingness analysis\nStatus: In progress — add actual maps, missingness tables, and summary findings before publishing\n\nMacroeconomics & Forecasting\n\n\nMixed-Frequency Macro Data Analysis (Coming Soon)\nA project inspired by internship work with macroeconomic indicators and consumption tracking. The future page can explain how monthly indicators and lower-frequency economic outcomes can be combined, what MIDAS regression tries to solve, and where forecast uncertainty matters.\nMethods: R · MIDAS · time series · macro indicators · uncertainty quantification\nStatus: Planned\n\nAdditional Work\nAdditional coursework and analysis projects are available on GitHub."
+  },
+  {
+    "objectID": "projects/methane.html",
+    "href": "projects/methane.html",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "",
+    "text": "Domain Environmental Data Science\n  Tools R · sf · terra · ggplot2 · tidyverse\n  Skills Spatial EDA · Missingness Analysis · Data Quality\n  Status In progress\nView on GitHub ← replace after you create the repo"
+  },
+  {
+    "objectID": "projects/methane.html#motivation",
+    "href": "projects/methane.html#motivation",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Motivation",
+    "text": "Motivation\nRemote sensing and environmental datasets often look comprehensive because they appear global and spatially continuous. In practice, the observed data can be highly uneven: retrieval quality, cloud cover, sensor limitations, and geographic conditions affect where valid observations exist.\nThis project focuses on a core EDA question: before modeling methane patterns, what parts of the spatial domain are actually observed, and what parts are systematically missing?\n\n  The main analytical idea is to treat missingness not only as a cleaning issue, but as an informative feature of the measurement process."
+  },
+  {
+    "objectID": "projects/methane.html#research-questions",
+    "href": "projects/methane.html#research-questions",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Research Questions",
+    "text": "Research Questions\n\nWhere are valid methane observations spatially concentrated?\nWhich regions have unusually high missingness or low retrieval quality?\nDoes missingness vary by region, time, or environmental condition?\nHow might structured missingness bias spatial summaries or downstream modeling?"
+  },
+  {
+    "objectID": "projects/methane.html#planned-eda-workflow",
+    "href": "projects/methane.html#planned-eda-workflow",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Planned EDA Workflow",
+    "text": "Planned EDA Workflow\n\n1. Spatial coverage map\n\n  Add map: number or proportion of valid observations per grid cell.\n\nThis map should answer whether the dataset has uniform coverage or whether some regions are consistently under-observed.\n\n\n2. Missingness by location and time\n\n  Add heatmap: missingness rate by latitude band, region, month, or grid cell.\n\nThe goal is to distinguish random missing values from structured gaps that could affect interpretation.\n\n\n3. Methane enhancement among observed cells\n\n  Add map: mean methane enhancement among valid observations only.\n\nThis should be interpreted together with the coverage map. High or low methane values are less defensible if they come from sparsely observed cells.\n\n\n4. Data quality diagnostics\nPossible diagnostics include retrieval quality flags, number of observations per cell, seasonal coverage changes, and comparisons between high-coverage and low-coverage regions."
+  },
+  {
+    "objectID": "projects/methane.html#expected-contribution",
+    "href": "projects/methane.html#expected-contribution",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Expected Contribution",
+    "text": "Expected Contribution\nThis project is not only about making spatial plots. The value is in showing how data availability affects statistical interpretation. A simple average over observed cells may overrepresent regions with better retrieval conditions and underrepresent regions where methane sources may still be important."
+  },
+  {
+    "objectID": "projects/methane.html#limitations-next-steps",
+    "href": "projects/methane.html#limitations-next-steps",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Limitations & Next Steps",
+    "text": "Limitations & Next Steps\n\nAdd the actual study region, time range, spatial resolution, and missingness rate once the dataset is finalized.\nAdd maps and tables from the R workflow.\nConsider whether downstream methods such as NMF or spatial clustering are appropriate only after the missingness structure is understood.\nAvoid overclaiming causal source attribution unless wind fields, inventories, or source data are included."
+  },
+  {
+    "objectID": "projects/methane.html#technical-notes",
+    "href": "projects/methane.html#technical-notes",
+    "title": "Methane Spatial EDA & Missingness Analysis",
+    "section": "Technical Notes",
+    "text": "Technical Notes\nThe intended workflow uses R with tidyverse, sf, terra, and ggplot2. The final repository should include code for data loading, filtering, spatial aggregation, visualization, and missingness summaries.\n← Back to Projects"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download PDF ← add your actual resume PDF here\n\nEducation\n\n\n  \n    University of Toronto\n    Expected June 2026\n  \n  HBSc, Data Science Specialist\n  \n    Relevant coursework: Mathematical Statistics, Applied Regression Analysis, Probability Theory, Computational Statistics, Time Series Analysis, Data Science, Algorithms, and Machine Learning.\n    Academic interests: statistical modeling, financial risk, portfolio analytics, macroeconomic data, and applied research.\n  \n\n\nExperience\n\n\n  \n    Financial Analyst Intern\n    May 2024 – July 2024\n  \n  Guotai Junan Securities · Shanghai, China\n  \n    Supported overseas consumption and macroeconomic tracking by organizing cross-country indicators from sources including CEIC and IMF.\n    Built and cleaned datasets covering government welfare, deficit rates, and commodity exports across multiple countries and classification systems.\n    Researched mixed-frequency data methods for macroeconomic tracking and summarized market views from investor roadshow notes.\n  \n\n\n\n  \n    Research Project — Stellar Spectra Analysis\n    Jan 2023 – Apr 2023\n  \n  University of Toronto · R, data analysis, statistical visualization\n  \n    Analyzed APOGEE stellar spectra data to study correlations among metal elements.\n    Conducted large-scale analysis in R and contributed to the project report and presentation.\n  \n\n\nProjects\n\n\n  \n    Methane Spatial EDA & Missingness Analysis\n    2026\n  \n  R, sf, terra, ggplot2\n  \n    Designed a spatial EDA workflow for methane observations, focusing on geographic coverage, missingness, and data quality before downstream modeling.\n    Planned visual diagnostics for observation density, missingness by region/time, and spatial patterns in methane enhancement.\n  \n\n\n\n  \n    Portfolio Risk Analytics\n    2026\n  \n  Python, pandas, numpy, scipy, matplotlib\n  \n    Built a project framework for analyzing portfolio volatility, covariance, VaR, and stress scenarios under alternative assumptions.\n    Focused on communicating how estimation windows and distributional choices affect risk conclusions.\n  \n\n\n\n  \n    Mixed-Frequency Macro Data Analysis\n    2024\n  \n  Guotai Junan Securities · macro indicators, mixed-frequency research\n  \n    Researched MIDAS-style methods for combining high-frequency indicators with lower-frequency macroeconomic outcomes.\n    Applied the idea to consumption tracking and disposable income analysis during internship work.\n  \n\n\nSkills\nLanguages: R, Python, SQL, Java\nStatistical Methods: Regression, GLMs, time series, clustering, dimensionality reduction, non-parametric methods, model evaluation\nRisk & Finance: Value-at-Risk, covariance estimation, portfolio risk, stress testing, macro indicators\nSpatial & Data: sf, terra, geopandas, pandas, tidyverse, ggplot2, matplotlib\nWorkflow: Git, GitHub, RStudio, VS Code, Jupyter, Quarto, LaTeX\n\nContact"
+  },
+  {
+    "objectID": "projects/portfolio-risk.html",
+    "href": "projects/portfolio-risk.html",
+    "title": "Portfolio Risk Analytics",
+    "section": "",
+    "text": "Domain Financial Risk\n  Tools Python · pandas · numpy · scipy · matplotlib\n  Skills Portfolio Risk · VaR · Covariance · Stress Testing\n  Status In progress\nView on GitHub ← replace after you create the repo"
+  },
+  {
+    "objectID": "projects/portfolio-risk.html#motivation",
+    "href": "projects/portfolio-risk.html#motivation",
+    "title": "Portfolio Risk Analytics",
+    "section": "Motivation",
+    "text": "Motivation\nRisk metrics are useful only when their assumptions are visible. Portfolio volatility, Value-at-Risk, and stress testing can produce very different conclusions depending on return distributions, covariance estimation, and sample windows.\nThis project is designed to answer a practical question: how much do portfolio risk conclusions change when we change the assumptions?\n\n  The goal is not to present one risk number as “the truth,” but to compare multiple risk estimates and explain why they differ."
+  },
+  {
+    "objectID": "projects/portfolio-risk.html#planned-analysis",
+    "href": "projects/portfolio-risk.html#planned-analysis",
+    "title": "Portfolio Risk Analytics",
+    "section": "Planned Analysis",
+    "text": "Planned Analysis\n\n1. Portfolio construction\nDefine a small multi-asset portfolio, for example broad equity ETFs, fixed income, and commodities. Compute daily returns and cumulative performance.\n\n  Add chart: cumulative returns or normalized price series for each asset.\n\n\n\n2. Volatility and covariance\nEstimate portfolio volatility using sample covariance and compare it with alternative covariance assumptions such as rolling windows or shrinkage.\n\n  Add chart: rolling annualized portfolio volatility.\n\n\n\n3. Value-at-Risk\nCompare several VaR approaches:\n\n\n\n\n\n\n\n\nMethod\nMain assumption\nOutput to add\n\n\n\n\nParametric normal VaR\nReturns are approximately normal\n95% and 99% VaR\n\n\nHistorical simulation\nPast empirical returns represent risk\n95% and 99% VaR\n\n\nFat-tailed model\nExtreme returns are more likely than under normality\n95% and 99% VaR\n\n\n\n\n  Add chart: return distribution with VaR thresholds.\n\n\n\n4. Stress testing\nDesign simple stress scenarios that are easy to explain:\n\nEquity drawdown scenario\nInterest-rate shock scenario\nCorrelation spike / diversification breakdown scenario\n\n\n  Add chart: portfolio impact under each stress scenario."
+  },
+  {
+    "objectID": "projects/portfolio-risk.html#expected-takeaways",
+    "href": "projects/portfolio-risk.html#expected-takeaways",
+    "title": "Portfolio Risk Analytics",
+    "section": "Expected Takeaways",
+    "text": "Expected Takeaways\n\nTail risk estimates are sensitive to distributional assumptions.\nCovariance and correlation are not stable through time.\nStress testing answers questions that VaR may hide, especially in extreme but plausible scenarios."
+  },
+  {
+    "objectID": "projects/portfolio-risk.html#limitations-next-steps",
+    "href": "projects/portfolio-risk.html#limitations-next-steps",
+    "title": "Portfolio Risk Analytics",
+    "section": "Limitations & Next Steps",
+    "text": "Limitations & Next Steps\n\nAdd tickers, sample period, and portfolio weights.\nAdd final VaR values and stress-test outputs.\nReport both VaR and Expected Shortfall if possible.\nKeep the interpretation focused on assumptions rather than claiming the model is predictive."
+  },
+  {
+    "objectID": "projects/portfolio-risk.html#technical-notes",
+    "href": "projects/portfolio-risk.html#technical-notes",
+    "title": "Portfolio Risk Analytics",
+    "section": "Technical Notes",
+    "text": "Technical Notes\nThe intended workflow uses Python with pandas, numpy, scipy, matplotlib, and optionally sklearn.covariance for shrinkage covariance estimation.\n← Back to Projects"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Kensley Zhou",
+    "section": "",
+    "text": "Kensley Zhou\n  \n    Data Science Specialist at the University of Toronto, working at the intersection\n    of statistical modeling, financial risk, portfolio analytics, and data-driven\n    decision-making under uncertainty.\n  \n  \n    Statistical Modeling\n    Financial Risk\n    Portfolio Analytics\n    Spatial Analysis\n    Time Series\n    R · Python · SQL\n  \n  View Projects\n  Resume\n\nSelected Projects\n\n\n  \n    Environmental · Spatial EDA\n    Methane Spatial EDA & Missingness Analysis\n    Spatial analysis of methane observations with a focus on data quality, geographic coverage gaps, structured missingness, and the limits of downstream inference.\n    \n      R\n      Spatial\n      Missingness\n      EDA\n    \n  \n\n  \n    Finance · Risk Analytics\n    Portfolio Risk Analytics\n    A risk analytics project for comparing volatility, covariance, Value-at-Risk, and stress scenarios across a multi-asset portfolio.\n    \n      Python\n      VaR\n      Covariance\n      Stress Testing\n    \n  \n\n  \n    Macroeconomics · Mixed-Frequency\n    Mixed-Frequency Macro Data Analysis\n    Consumption tracking and macroeconomic forecasting using mixed-frequency data, inspired by internship work with macroeconomic indicators.\n    \n      Time Series\n      MIDAS\n      Forecasting\n      R\n    \n  \n\n  \n    More\n    View All Projects →\n    Additional work in statistical inference, regression modeling, and applied data analysis across finance, economics, and environmental science.\n    \n      Statistics\n      Inference\n      Regression\n    \n  \n\n\n\nApproach\nI’m drawn to problems where data quality, missingness, temporal structure, or distributional assumptions meaningfully shape what conclusions are defensible. My projects emphasize careful problem framing before modeling — understanding what the data can and cannot tell us — rather than applying methods mechanically.\nI’m interested in risk analytics, investment analytics, research assistant, and data science roles, especially where statistical reasoning needs to be communicated clearly to business or research stakeholders.\n→ About me  |  Contact"
+  }
+]

@@ -1,0 +1,94 @@
+---
+title: ""
+page-layout: full
+---
+
+```{=html}
+<section class="hero-section">
+  <h1>Kensley Zhou</h1>
+  <p class="tagline">
+    Data Science Specialist at the University of Toronto, working at the intersection
+    of statistical modeling, financial risk, portfolio analytics, and data-driven
+    decision-making under uncertainty.
+  </p>
+  <div class="badges">
+    <span class="badge-pill">Statistical Modeling</span>
+    <span class="badge-pill">Financial Risk</span>
+    <span class="badge-pill">Portfolio Analytics</span>
+    <span class="badge-pill">Spatial Analysis</span>
+    <span class="badge-pill">Time Series</span>
+    <span class="badge-pill">R · Python · SQL</span>
+  </div>
+  <a href="projects.qmd" class="btn-primary-custom">View Projects</a>
+  <a href="resume.qmd" class="btn-outline-custom">Resume</a>
+</section>
+```
+
+```{=html}
+<p class="section-label">Selected Projects</p>
+```
+
+```{=html}
+<div class="project-grid">
+
+  <a class="project-card" href="projects/methane.html">
+    <div class="card-domain">Environmental · Spatial EDA</div>
+    <h3>Methane Spatial EDA &amp; Missingness Analysis</h3>
+    <p>Spatial analysis of methane observations with a focus on data quality, geographic coverage gaps, structured missingness, and the limits of downstream inference.</p>
+    <div class="tag-row">
+      <span class="tag">R</span>
+      <span class="tag">Spatial</span>
+      <span class="tag">Missingness</span>
+      <span class="tag">EDA</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="projects/portfolio-risk.html">
+    <div class="card-domain">Finance · Risk Analytics</div>
+    <h3>Portfolio Risk Analytics</h3>
+    <p>A risk analytics project for comparing volatility, covariance, Value-at-Risk, and stress scenarios across a multi-asset portfolio.</p>
+    <div class="tag-row">
+      <span class="tag">Python</span>
+      <span class="tag">VaR</span>
+      <span class="tag">Covariance</span>
+      <span class="tag">Stress Testing</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="projects.qmd">
+    <div class="card-domain">Macroeconomics · Mixed-Frequency</div>
+    <h3>Mixed-Frequency Macro Data Analysis</h3>
+    <p>Consumption tracking and macroeconomic forecasting using mixed-frequency data, inspired by internship work with macroeconomic indicators.</p>
+    <div class="tag-row">
+      <span class="tag">Time Series</span>
+      <span class="tag">MIDAS</span>
+      <span class="tag">Forecasting</span>
+      <span class="tag">R</span>
+    </div>
+  </a>
+
+  <a class="project-card" href="projects.qmd">
+    <div class="card-domain">More</div>
+    <h3>View All Projects →</h3>
+    <p>Additional work in statistical inference, regression modeling, and applied data analysis across finance, economics, and environmental science.</p>
+    <div class="tag-row">
+      <span class="tag">Statistics</span>
+      <span class="tag">Inference</span>
+      <span class="tag">Regression</span>
+    </div>
+  </a>
+
+</div>
+```
+
+---
+
+```{=html}
+<p class="section-label" style="margin-top:3rem;">Approach</p>
+```
+
+I'm drawn to problems where data quality, missingness, temporal structure, or distributional assumptions meaningfully shape what conclusions are defensible. My projects emphasize careful problem framing before modeling — understanding *what the data can and cannot tell us* — rather than applying methods mechanically.
+
+I'm interested in **risk analytics, investment analytics, research assistant, and data science roles**, especially where statistical reasoning needs to be communicated clearly to business or research stakeholders.
+
+→ [About me](about.qmd) &nbsp;|&nbsp; [Contact](about.qmd#contact)

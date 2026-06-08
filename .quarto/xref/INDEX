@@ -1,0 +1,20 @@
+{
+  "resume.qmd": {
+    "resume.html": "1943ac36"
+  },
+  "projects/methane.qmd": {
+    "methane.html": "d2738b60"
+  },
+  "projects/portfolio-risk.qmd": {
+    "portfolio-risk.html": "c11e72d6"
+  },
+  "projects.qmd": {
+    "projects.html": "f03e7f92"
+  },
+  "index.qmd": {
+    "index.html": "884dd8e5"
+  },
+  "about.qmd": {
+    "about.html": "f9236363"
+  }
+}

@@ -1,0 +1,52 @@
+---
+title: "Projects"
+---
+
+These projects reflect my work in statistical modeling, financial risk, spatial analysis, and applied data analysis. The emphasis is not only technical implementation, but also problem framing: what the data supports, where the assumptions are load-bearing, and how findings should be communicated.
+
+---
+
+```{=html}
+<p class="section-label">Finance & Risk</p>
+```
+
+### [Portfolio Risk Analytics](projects/portfolio-risk.qmd)
+
+A portfolio risk analytics project comparing volatility, covariance, Value-at-Risk, and stress scenarios across a multi-asset portfolio. The central question is: how sensitive are risk conclusions to distributional assumptions and estimation windows?
+
+**Methods:** Python · portfolio covariance · VaR · historical simulation · stress testing  
+**Status:** In progress — add final plots and metric values before publishing
+
+---
+
+```{=html}
+<p class="section-label">Environmental & Spatial</p>
+```
+
+### [Methane Spatial EDA & Missingness Analysis](projects/methane.qmd)
+
+Exploratory analysis of methane observations with a focus on geographic coverage patterns, structured missingness, and what these gaps imply for downstream analysis.
+
+**Methods:** R · `sf` · `terra` · spatial visualization · missingness analysis  
+**Status:** In progress — add actual maps, missingness tables, and summary findings before publishing
+
+---
+
+```{=html}
+<p class="section-label">Macroeconomics & Forecasting</p>
+```
+
+### Mixed-Frequency Macro Data Analysis *(Coming Soon)*
+
+A project inspired by internship work with macroeconomic indicators and consumption tracking. The future page can explain how monthly indicators and lower-frequency economic outcomes can be combined, what MIDAS regression tries to solve, and where forecast uncertainty matters.
+
+**Methods:** R · MIDAS · time series · macro indicators · uncertainty quantification  
+**Status:** Planned
+
+---
+
+```{=html}
+<p class="section-label">Additional Work</p>
+```
+
+Additional coursework and analysis projects are available on [GitHub](https://github.com/kzyanj).

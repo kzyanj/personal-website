@@ -1,0 +1,101 @@
+---
+title: "Methane Spatial EDA & Missingness Analysis"
+description: "Exploratory analysis of methane observations — geographic coverage, structured missingness, and what the gaps reveal."
+date: "2026"
+categories: [Spatial, Environmental, EDA, R]
+---
+
+```{=html}
+<div class="project-meta">
+  <div class="meta-item"><strong>Domain</strong> Environmental Data Science</div>
+  <div class="meta-item"><strong>Tools</strong> R · sf · terra · ggplot2 · tidyverse</div>
+  <div class="meta-item"><strong>Skills</strong> Spatial EDA · Missingness Analysis · Data Quality</div>
+  <div class="meta-item"><strong>Status</strong> In progress</div>
+</div>
+```
+
+[View on GitHub](https://github.com/kzyanj/YOUR_METHANE_REPO){.btn-primary-custom} ← replace after you create the repo
+
+---
+
+## Motivation
+
+Remote sensing and environmental datasets often look comprehensive because they appear global and spatially continuous. In practice, the observed data can be highly uneven: retrieval quality, cloud cover, sensor limitations, and geographic conditions affect where valid observations exist.
+
+This project focuses on a core EDA question: **before modeling methane patterns, what parts of the spatial domain are actually observed, and what parts are systematically missing?**
+
+```{=html}
+<div class="callout-insight">
+  The main analytical idea is to treat missingness not only as a cleaning issue, but as an informative feature of the measurement process.
+</div>
+```
+
+---
+
+## Research Questions
+
+1. Where are valid methane observations spatially concentrated?
+2. Which regions have unusually high missingness or low retrieval quality?
+3. Does missingness vary by region, time, or environmental condition?
+4. How might structured missingness bias spatial summaries or downstream modeling?
+
+---
+
+## Planned EDA Workflow
+
+### 1. Spatial coverage map
+
+```{=html}
+<div class="plot-placeholder">
+  Add map: number or proportion of valid observations per grid cell.
+</div>
+```
+
+This map should answer whether the dataset has uniform coverage or whether some regions are consistently under-observed.
+
+### 2. Missingness by location and time
+
+```{=html}
+<div class="plot-placeholder">
+  Add heatmap: missingness rate by latitude band, region, month, or grid cell.
+</div>
+```
+
+The goal is to distinguish random missing values from structured gaps that could affect interpretation.
+
+### 3. Methane enhancement among observed cells
+
+```{=html}
+<div class="plot-placeholder">
+  Add map: mean methane enhancement among valid observations only.
+</div>
+```
+
+This should be interpreted together with the coverage map. High or low methane values are less defensible if they come from sparsely observed cells.
+
+### 4. Data quality diagnostics
+
+Possible diagnostics include retrieval quality flags, number of observations per cell, seasonal coverage changes, and comparisons between high-coverage and low-coverage regions.
+
+---
+
+## Expected Contribution
+
+This project is not only about making spatial plots. The value is in showing how **data availability affects statistical interpretation**. A simple average over observed cells may overrepresent regions with better retrieval conditions and underrepresent regions where methane sources may still be important.
+
+---
+
+## Limitations & Next Steps
+
+- Add the actual study region, time range, spatial resolution, and missingness rate once the dataset is finalized.
+- Add maps and tables from the R workflow.
+- Consider whether downstream methods such as NMF or spatial clustering are appropriate only after the missingness structure is understood.
+- Avoid overclaiming causal source attribution unless wind fields, inventories, or source data are included.
+
+---
+
+## Technical Notes
+
+The intended workflow uses R with `tidyverse`, `sf`, `terra`, and `ggplot2`. The final repository should include code for data loading, filtering, spatial aggregation, visualization, and missingness summaries.
+
+← [Back to Projects](../projects.qmd)
